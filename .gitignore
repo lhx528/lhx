@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Outputs (keep generated listings out of the repo by default)
+listing*.xlsx
+listing*.csv
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
